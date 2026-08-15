@@ -1,0 +1,11 @@
+- [Home](Home)
+- [Overview](Overview)
+
+- [Getting Started](Getting-Started)
+  - [Summary](Getting-Started#summary)
+  - [Prerequisite](Getting-Started#prerequisite)
+  - [Choose how to use WhatsApp](Getting-Started#choose-how-to-use-whatsapp)
+    - [WhatsApp Desktop](Getting-Started#whatsapp-desktop)
+    - [WhatsApp Web](Getting-Started#whatsapp-web)
+  - [Linking WhatsApp Account](Getting-Started#linking-whatsapp-account)
+    - [Example](Getting-Started#example)

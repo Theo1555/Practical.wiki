@@ -36,7 +36,7 @@ WhatsApp allows the use of GIFs and stickers to make messaging more expressive. 
 ### Expected result:
 The selected GIF or sticker appears in the chat and is sent to the recipient.
 
-### Tip: You can use the search bar to quickly find a GIF that matches what you want to express.
+Tip: You can use the search bar to quickly find a GIF that matches what you want to express.
 
 
 
@@ -69,6 +69,6 @@ WhatsApp's search feature allows you to quickly find specific messages within yo
 2. Enter a keyword or phrase from the message you're looking for.
 3. Select a result to open the conversation and view the message.
 
-### Tip: Use a specific keyword or phrase to narrow down your search results.
+Tip: Use a specific keyword or phrase to narrow down your search results.
 
 

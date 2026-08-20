@@ -5,3 +5,7 @@ This knowledge base provides practical guides to help new users get started with
 
 # Table of Contents
 1. [Getting Started](#Getting-Started)
+2. [Messaing](#Messaging)
+3. [Make Calls](#Make-Calls)
+4. [Making Calls 2.0](#Making-Calls-2.0)
+5. 

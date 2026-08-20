@@ -4,7 +4,7 @@ WhatsApp is a messaging and communication platform that allows users to send mes
 This knowledge base provides practical guides to help new users get started with WhatsApp, understand its core features, configure their account, and manage important privacy and permission settings.
 
 # Table of Contents
-1. [Getting Started](#Getting-Started)
+1. [Summary](#Summary)
 2. [Messaging](#Messaging)
 3. [Make Calls](#Make-Calls)
 4. [Making Calls 2.0](#Making-Calls-2.0)

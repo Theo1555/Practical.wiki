@@ -5,12 +5,18 @@ WhatsApp allows you to make voice and video calls with multiple people at the sa
 1. Open the WhatsApp group.
 2. Tap on either the phone or camera icon.
 3. The call begins
-4. Other member can see that call is in progress and join the call if they want.
+4. Other members can see that the call is in progress and join the call if they want.
 
 ## Add People During a Call 
-1. During the call, tap the Add participant option.
-2. Select the contact you want to invite.
-3. The person will receive an invitation to join the call.
+1. During the call, click the (⋮) More options icon
+2. Tap the Add participant option.
+3. Select the contact you want to invite.
+4. The person will receive an invitation to join the call.
+
+
+<img width="700" height="408" alt="Open the chat with the contact (3)" src="https://github.com/user-attachments/assets/833a3370-1603-4761-a1e2-4849b7182c9c" />
+
+
 
 ## Receiving a Call While Already on Another Call
 

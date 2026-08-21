@@ -9,6 +9,12 @@ WhatsApp allows you to share photos and videos directly from your computer with 
 5. Add a caption if needed.
 6. Click Send. 
 
+
+
+<img width="700" height="508" alt="Open the chat with the contact (4)" src="https://github.com/user-attachments/assets/91e2cc46-12aa-4755-bca7-e6c42091bd21" />
+
+
+
 ## Sending Multiple Photos or Videos
 You can send several photos or videos at the same time.
 1. Open the chat with the contact or group you want to send the media to.
@@ -17,6 +23,11 @@ You can send several photos or videos at the same time.
 4. Select multiple files on your laptop.
 5. Add a caption if needed.
 6. Click Send. 
+
+
+<img width="700" height="508" alt="Open the chat with the contact (5)" src="https://github.com/user-attachments/assets/080450fb-d817-489e-8f56-4324d8cc8ee6" />
+
+
 
 WhatsApp will send the selected media together in the chat.
 
@@ -55,6 +66,15 @@ If you want to send a photo without WhatsApp applying its usual media compressio
 4. Browse to the image file on your computer.
 5. Select the file.
 6. Click Send.
+
+<img width="700" height="508" alt="Open the chat with the contact (6)" src="https://github.com/user-attachments/assets/a055bf07-3df5-483c-88ba-a1dc30e54c72" />
+
+
+
+<img width="279" height="111" alt="Screenshot 2026-08-21 143207" src="https://github.com/user-attachments/assets/af52d91e-4e70-4416-a011-aee077044fff" />
+
+
+
 
 Sending an image as a document can help preserve its original quality.
 

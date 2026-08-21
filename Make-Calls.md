@@ -18,6 +18,11 @@ WhatsApp allows you to make video & voice calls directly from your laptop. This 
 3. Tap the video camera icon at the top of the chat.
 4. WhatsApp will start the call.
 
+
+<img width="700" height="508" alt="Open the chat with the contact (1)" src="https://github.com/user-attachments/assets/c518848b-c508-4d0d-98a5-84ad83be0f3c" />
+
+
+
 ## Switching Between Voice and Video Calls
 1. Start or answer a voice call.
 2. During the call, tap the camera icon.
@@ -28,6 +33,10 @@ WhatsApp allows you to make video & voice calls directly from your laptop. This 
 1. Start or answer a video call.
 2. During the call, tap the camera icon to turn off your camera.
 3. The call will continue with audio while your camera remains off.
+
+
+<img width="700" height="608" alt="Open the chat with the contact (2)" src="https://github.com/user-attachments/assets/28594770-1732-4bf9-8dcf-32627b2f6da1" />
+
 
 ## Using call controls
 

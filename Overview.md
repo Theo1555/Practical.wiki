@@ -5,14 +5,14 @@ This knowledge base provides practical guides to help new users get started with
 
 # Table of Contents
 1. [Getting Started](#getting-started)
-2. [Messaging](#Messaging)
-3. [Make Calls](#Make-Calls)
-4. [Making Calls 2.0](#Making-Calls-2.0)
-5. [Sharing Photos or Videos](#Sharing-Photos-or-Videos)
-6. [WhatsApp Status](#WhatsApp-Status)
-7. [Contacts](#Contacts)
-8. [Groups](#Groups)
-9. [Privacy & Security](#Privacy-&-Security)
-10. [Troubleshooting](#Troubleshooting)
+2. [Messaging](#messaging)
+3. [Make Calls](#make-calls)
+4. [Making Calls 2.0](#making-calls-20)
+5. [Sharing Photos or Videos](#sharing-photos-or-videos)
+6. [WhatsApp Status](#whatsapp-status)
+7. [Contacts](#contacts)
+8. [Groups](#groups)
+9. [Privacy & Security](#privacy--security)
+10. [Troubleshooting](#troubleshooting)
 
 [Getting Started](#Getting-Started)

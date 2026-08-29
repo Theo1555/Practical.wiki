@@ -87,4 +87,4 @@ You can delete photos or videos that you have sent in a chat.
 3. Select Delete.
 4. Choose the appropriate deletion option.
 
-Depending on the message and available options, you may be able to delete the media for yourself or for everyone in the conversatio
+Depending on the message and available options, you may be able to delete the media for yourself or for everyone in the conversation

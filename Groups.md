@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 WhatsApp allows users to create and manage group conversations with multiple contacts. This section provides a step-by-step guide to creating, managing, and participating in WhatsApp groups.
 
 ## Creating a Group

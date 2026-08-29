@@ -38,7 +38,6 @@ WhatsApp allows you to make video & voice calls directly from your laptop. This 
 <img width="700" height="608" alt="Open the chat with the contact (2)" src="https://github.com/user-attachments/assets/28594770-1732-4bf9-8dcf-32627b2f6da1" />
 
 
-## Using call controls
 
 
 
